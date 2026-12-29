@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="260" viewBox="0 0 1080 260" role="img" aria-labelledby="title desc">
+  <title id="title">Maaz Ahmad · Power Platform Developer</title>
+  <desc id="desc">A client record and an email follow two paths through an automation to a shared folder.</desc>
+  <defs>
+    <linearGradient id="bg" x2="1" y2=".45">
+      <stop stop-color="#0a142a"/><stop offset=".65" stop-color="#10294e"/><stop offset="1" stop-color="#092637"/>
+    </linearGradient>
+    <linearGradient id="blue" x2=".8" y2="1">
+      <stop stop-color="#55ccff"/><stop offset=".55" stop-color="#2879fa"/><stop offset="1" stop-color="#4245d8"/>
+    </linearGradient>
+    <linearGradient id="teal" x2=".4" y2="1">
+      <stop stop-color="#9bffe9"/><stop offset="1" stop-color="#28d9bc"/>
+    </linearGradient>
+    <linearGradient id="lines">
+      <stop stop-color="#7cbcff"/><stop offset="1" stop-color="#59ffdb"/>
+    </linearGradient>
+    <pattern id="grid" width="22" height="22" patternUnits="userSpaceOnUse">
+      <circle cx="11" cy="11" r="1.2" fill="#9bbffd" opacity=".28"/>
+    </pattern>
+    <linearGradient id="fade">
+      <stop stop-color="white" stop-opacity="0"/><stop offset=".6" stop-color="white"/>
+    </linearGradient>
+    <mask id="gridMask"><rect width="1080" height="260" fill="url(#fade)" rx="18"/></mask>
+    <radialGradient id="aura">
+      <stop stop-color="#287fff" stop-opacity=".48"/><stop offset="1" stop-color="#287fff" stop-opacity="0"/>
+    </radialGradient>
+    <style>
+      .signal { stroke-dasharray: 12 430; animation: transmit 4s linear infinite; }
+      .delayed { animation-delay: -2s; }
+      @keyframes transmit { from { stroke-dashoffset: 0 } to { stroke-dashoffset: -442 } }
+      @media (prefers-reduced-motion:reduce) { .signal { animation:none; opacity:0 } }
+    </style>
+  </defs>
+  <rect width="1080" height="260" rx="18" fill="url(#bg)"/>
+  <rect width="1080" height="260" mask="url(#gridMask)" fill="url(#grid)"/>
+  <ellipse cx="811" cy="130" rx="193" ry="130" fill="url(#aura)"/>
+  <g font-family="Segoe UI, Helvetica, Arial, sans-serif">
+    <text x="50" y="128" font-size="76" font-weight="700" letter-spacing="-3" fill="#f6faff">Maaz Ahmad<tspan fill="#5bf3d5">.</tspan></text>
+    <text x="54" y="181" font-size="34" font-weight="500" fill="#b7d8ff">Power Platform Developer</text>
+  </g>
+  <g fill="none" stroke-linecap="round">
+    <path d="M630 70H700Q720 70 720 90V110Q720 130 740 130H957 M630 190H700Q720 190 720 170V150Q720 130 740 130" stroke="url(#lines)" stroke-width="3"/>
+    <g stroke="#f5ffff" stroke-width="5">
+      <path class="signal" d="M630 70H700Q720 70 720 90V110Q720 130 740 130H957"/>
+      <path class="signal delayed" d="M630 190H700Q720 190 720 170V150Q720 130 740 130H957"/>
+    </g>
+    <circle cx="736" cy="130" r="5" fill="#9ddfff" stroke="#142441" stroke-width="2"/>
+  </g>
+  <g fill="#122e51" stroke="#679ee5" stroke-width="2">
+    <rect x="586" y="32" width="76" height="76" rx="19"/>
+    <rect x="586" y="152" width="76" height="76" rx="19"/>
+  </g>
+  <g fill="none" stroke="#a6d6ff" stroke-linecap="round" stroke-linejoin="round" stroke-width="3.4">
+    <circle cx="618" cy="64" r="7"/>
+    <path d="M605 84Q606 74 618 74T631 84M632 61H643M634 69H643"/>
+    <rect x="605" y="176" width="38" height="28" rx="5"/>
+    <path d="M606 180L621 191Q624 193 627 191L642 180"/>
+  </g>
+  <rect x="749" y="68" width="124" height="124" rx="37" fill="#3284f7" fill-opacity=".17" stroke="#60bafa" stroke-opacity=".5"/>
+  <rect x="760" y="79" width="102" height="102" rx="27" fill="url(#blue)" stroke="#86cfff" stroke-width="2"/>
+  <path d="M820 96L785 136H807L801 164L837 123H814Z" fill="#fff" stroke="#fff" stroke-width="3" stroke-linejoin="round"/>
+  <rect x="929" y="87" width="86" height="86" rx="22" fill="#0b3a45" stroke="#4adfc4" stroke-width="2"/>
+  <path d="M949 118Q949 112 955 112H966L973 119H989Q995 119 995 125V143Q995 149 989 149H955Q949 149 949 143Z" fill="url(#teal)"/>
+  <path d="M964 134L970 140L981 128" fill="none" stroke="#0b4345" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
